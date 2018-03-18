@@ -7,7 +7,7 @@
 |  5 |     227367    | MUHAMAD AIMAN BIN MUHAMAD ZAWAWI        | Dr. Rohaida Romli                           |   |
 |  6 |     228615    | ABDIFATAH HUSSEIN HASSAN                | Dr. Ishola Dada Muraina                     |   |
 |  7 |     230004    | ODETA PEACE OGHENEVWARHO                | Dr. Ishola Dada Muraina                     |   |
-|  8 |     230753    | ACHMAD ZULKARNAIN                       | Dr. Mustafa Muwafak Theab   Alobaedy        |   |
+|  8 |     230753    | ACHMAD ZULKARNAIN                       | Dr. Mustafa Muwafak Theab Alobaedy          |   |
 |  9 |     230780    | MISS KODEEYOH HOSOH                     | Dr. Husniza binti Husni                     |   |
 | 10 |     231006    | HIM ZERKINY                             | Aniza binti Mohamed Din                     |   |
 | 11 |     231074    | NEOH YU HAO                             | Dr. Mohd. Nizam Bin Omar                    |   |
@@ -73,8 +73,8 @@
 | 71 |     234387    | TEH FU HAU                              | Dr. Syahida Binti Hassan                    |   |
 | 72 |     234400    | NORSUHADAH BINTI NOR ROSLI              | Dr. Syahida Binti Hassan                    |   |
 | 73 |     234422    | HAZMAN BIN GHAZALI                      | Dr. Syahida Binti Hassan                    |   |
-| 74 |     234454    | ANG QI XIA                              | Dr. Shafinah Farvin binti   Packeer Mohamed |   |
-| 75 |     234476    | MUHAMMAD AZRI HAMIDUDDIN BIN ABD AZIZ   | Dr. Shafinah Farvin binti   Packeer Mohamed |   |
+| 74 |     234454    | ANG QI XIA                              | Dr. Shafinah Farvin binti Packeer Mohamed   |   |
+| 75 |     234476    | MUHAMMAD AZRI HAMIDUDDIN BIN ABD AZIZ   | Dr. Shafinah Farvin binti Packeer Mohamed   |   |
 | 76 |     234486    | MOHAMAD NUR FIRDAUS BIN KAMAARIPIN      | Sharmila Binti Mat Yusof                    |   |
 | 77 |     234607    | CHAN XIU TING                           | Sharmila Binti Mat Yusof                    |   |
 | 78 |     234892    | MURNI AMIRA BINTI ZAINUL MASRI          | Wan Hussain Wan Ishak                       |   |
